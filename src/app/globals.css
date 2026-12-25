@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-brand-cyan: #009FE3;
+  --color-brand-cyan-dark: #007BB0;
+  --color-action-orange: #F56A00;
+  --color-action-orange-accessible: #D95B00;
+  --color-urgency-crimson: #D9261C;
+  --color-deep-slate: #0F172A;
+  --color-soft-mist: #F8FAFC;
+  --color-border-slate: #E2E8F0;
+  --color-whatsapp: #25D366;
+
+  --font-heading: var(--font-plus-jakarta), "Montserrat", sans-serif;
+  --font-body: var(--font-inter), "DM Sans", sans-serif;
+
+  --container-site: 1280px;
+  --radius-card: 12px;
+  --shadow-card: 0 4px 20px rgba(15, 23, 42, 0.05);
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--font-body);
+    color: var(--color-deep-slate);
+    background-color: #ffffff;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); }
+  .tabular-nums { font-variant-numeric: tabular-nums; }
+  :focus-visible { outline: 2px solid #009FE3; outline-offset: 2px; }
+}
+
+@layer components {
+  .site-container {
+    width: 100%;
+    max-width: 1280px;
+    margin-inline: auto;
+    padding-inline: 16px;
+  }
+  @media (min-width: 768px) {
+    .site-container { padding-inline: 24px; }
+  }
+
+  .section-padding { padding-block: 48px; }
+  @media (min-width: 768px) {
+    .section-padding { padding-block: 80px; }
+  }
+
+  .card-surface {
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+    background: #FFFFFF;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+  }
+  .card-surface:hover {
+    transform: translateY(-4px);
+    border-color: #009FE3;
+  }
+
+  .media-frame {
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    border-radius: 12px 12px 0 0;
+    background-color: #F8FAFC;
+  }
+  .media-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .btn-primary-orange {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    min-width: 44px;
+    padding: 0.625rem 1.25rem;
+    border-radius: 0.5rem;
+    background-color: #D95B00;
+    color: #FFFFFF;
+    font-weight: 600;
+    transition: background-color 150ms ease;
+  }
+  .btn-primary-orange:hover { background-color: #B84D00; }
+
+  .btn-whatsapp-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    min-width: 44px;
+    padding: 0.625rem 1.25rem;
+    border-radius: 0.5rem;
+    border: 1px solid #25D366;
+    color: #0F172A;
+    font-weight: 500;
+    background-color: #FFFFFF;
+    transition: background-color 150ms ease;
+  }
+  .btn-whatsapp-outline:hover { background-color: rgba(37, 211, 102, 0.08); }
+
+  
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 25s linear infinite;
+}
+
+/* Mobile responsiveness & overflow protection */
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img, video, iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Prevent long words / URLs from overflowing cards on small screens */
+p, h1, h2, h3, h4, h5, h6, a, span, td, th {
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+/* Better mobile tap behavior */
+button, a {
+  touch-action: manipulation;
+}
+/* Prevent iOS input zoom on focus (needs >=16px on inputs) */
+input, select, textarea {
+  font-size: 16px;
+}
+@media (min-width: 640px) {
+  input, select, textarea {
+    font-size: 14px;
+  }
+}

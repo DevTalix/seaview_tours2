@@ -1,0 +1,265 @@
+{
+  "cars": [
+    {
+      "id": "6e80e1b4-e1aa-42a3-a84e-e884d7d1026c",
+      "slug": "toyota-noah",
+      "name": "Toyota Noah",
+      "type": "Executive",
+      "image": "/uploads/1aa194e4-9c9b-4830-886d-e74856936256.jpg",
+      "description": "A premium luxury minivan offering exceptional comfort, spacious seating and a refined travel experience. Ideal for VIP transportation, airport transfers, executive travel and family trips.",
+      "seats": 5,
+      "transmission": "Automatic",
+      "priceUsd": 100
+    },
+    {
+      "id": "e522e7ea-38c0-49a3-b70c-d1b695c80833",
+      "slug": "alphard-white",
+      "name": "Alphard White",
+      "type": "Executive",
+      "image": "/uploads/fce5e813-521d-4069-8c9a-eb8aa90d74a6.jpg",
+      "description": "A premium luxury minivan offering exceptional comfort, spacious seating and a refined travel experience. Ideal for VIP transportation, airport transfers, executive travel and family trips.",
+      "seats": 5,
+      "transmission": "Automatic",
+      "priceUsd": 100
+    },
+    {
+      "id": "878ec2e8-6c47-4ae9-8c61-5e8cb3286fc9",
+      "slug": "alphard-3",
+      "name": "Alphard 3",
+      "type": "Executive",
+      "image": "/uploads/35b086c8-5b4f-41a5-8401-d39ca2497962.jpg",
+      "description": "A premium luxury minivan offering exceptional comfort, spacious seating and a refined travel experience. Ideal for VIP transportation, airport transfers, executive travel and family trips.",
+      "seats": 5,
+      "transmission": "Automatic",
+      "priceUsd": 150
+    },
+    {
+      "id": "12ee7399-e205-4db7-aa84-5a59bdc12b14",
+      "slug": "benz",
+      "name": "Benz",
+      "type": "Executive",
+      "image": "/uploads/dc77d412-f8a2-4dc3-ada5-c53228fa383b.jpg",
+      "description": "A luxury vehicle combining elegance, comfort and performance. Ideal for executive transportation, VIP transfers, business trips and premium travel experiences.",
+      "seats": 5,
+      "transmission": "Automatic",
+      "priceUsd": 200
+    },
+    {
+      "id": "69bafdd1-bdf5-4790-97ae-697754c3c8a2",
+      "slug": "cross-country",
+      "name": "Cross Country",
+      "type": "Executive",
+      "image": "/uploads/578ecb20-fc25-4763-9987-fce17c030e56.jpg",
+      "description": "A spacious and versatile luxury SUV offering excellent comfort, safety and performance. Ideal for family trips, long-distance journeys, countryside exploration and premium travel experiences.",
+      "seats": 5,
+      "transmission": "Automatic",
+      "priceUsd": 204
+    },
+    {
+      "id": "7185a7a4-baad-4d4c-ad9c-83d81427045e",
+      "slug": "mercedese-benz",
+      "name": "Mercedese Benz",
+      "type": "Executive",
+      "image": "/uploads/6816219c-3f41-4bca-b113-6013f9a21953.jpg",
+      "description": "A luxury vehicle combining elegance, comfort and performance. Ideal for executive transportation, VIP transfers, business trips and premium travel experiences.",
+      "seats": 5,
+      "transmission": "Automatic",
+      "priceUsd": 100
+    },
+    {
+      "id": "68fd83bc-2cbd-4b1e-8206-c32592a2645f",
+      "slug": "range-rover",
+      "name": "Range Rover",
+      "type": "Executive",
+      "image": "/uploads/7ba7e23a-f26b-440d-b978-2f7043d87c94.jpg",
+      "description": "A prestigious luxury SUV combining sophisticated design, powerful performance and exceptional comfort. Ideal for VIP transportation, executive travel, safari adventures and premium road trips.",
+      "seats": 5,
+      "transmission": "Automatic",
+      "priceUsd": 200
+    },
+    {
+      "id": "6995f5eb-9eb2-4faa-b010-157ca4922095",
+      "slug": "cross-country-white",
+      "name": "Cross-Country White",
+      "type": "Executive",
+      "image": "/uploads/e8875e4a-e593-4c45-88f2-cf496d27b9a1.jpg",
+      "description": "A spacious and versatile luxury SUV offering excellent comfort, safety and performance. Ideal for family trips, long-distance journeys, countryside exploration and premium travel experiences.",
+      "seats": 5,
+      "transmission": "Automatic",
+      "priceUsd": 205
+    },
+    {
+      "id": "360ecb37-c80c-4b6a-a0e6-a819778f82d9",
+      "slug": "suv",
+      "name": "SUV",
+      "type": "Executive",
+      "image": "/uploads/77cf5d79-e94b-4059-afdf-af9538b652b8.jpg",
+      "description": "A spacious and versatile luxury SUV offering excellent comfort, safety and performance. Ideal for family trips, long-distance journeys, countryside exploration and premium travel experiences.",
+      "seats": 5,
+      "transmission": "Automatic",
+      "priceUsd": 200
+    },
+    {
+      "id": "d06a1197-10a6-4f62-923e-0975560d9f6f",
+      "slug": "coaster-white",
+      "name": "Coaster White",
+      "type": "Executive",
+      "image": "/uploads/8eb9d98a-d092-4642-9c67-c49d14d3c99f.jpg",
+      "description": "A spacious and reliable passenger minibus designed for comfortable group transportation. Ideal for corporate trips, family outings, airport transfers, school trips and organized tours.",
+      "seats": 32,
+      "transmission": "Automatic",
+      "priceUsd": 101
+    },
+    {
+      "id": "10ff1aec-7faf-42bd-be13-ec93fb4a4b6e",
+      "slug": "coaster-blue",
+      "name": "Coaster Blue",
+      "type": "Executive",
+      "image": "/uploads/23d9f753-3fc9-4f48-a913-465abe7e0c8d.jpg",
+      "description": "A spacious and reliable passenger minibus designed for comfortable group transportation. Ideal for corporate trips, family outings, airport transfers, school trips and organized tours.",
+      "seats": 32,
+      "transmission": "Automatic",
+      "priceUsd": 100
+    }
+  ],
+  "tours": [
+    {
+      "id": "176feb5f-7669-4c52-89fd-843e2823b32c",
+      "slug": "bwindi-impenetrable-national-park",
+      "area": "Bwindi Impenetrable National Park",
+      "days": 3,
+      "description": "Experience an unforgettable gorilla trekking adventure in Uganda's beautiful Bwindi rainforest, home to endangered mountain gorillas.",
+      "priceUsd": 1200,
+      "image": "/uploads/34e06f6c-860a-4685-aee3-2a282dd22cbd.jpg",
+      "itinerary": "- Day 1: Transfer to Bwindi and check into accommodation.\n- Day 2: Gorilla trekking experience and community visit.\n- Day 3: Breakfast and return to Kampala."
+    },
+    {
+      "id": "9b1c2775-35e7-453b-a8c3-1e2b9d37a7a4",
+      "slug": "murchison-falls-national-park",
+      "area": "Murchison Falls National Park",
+      "days": 3,
+      "description": "Discover Uganda's largest national park through exciting game drives, wildlife encounters and breathtaking views of Murchison Falls.",
+      "priceUsd": 650,
+      "image": "/uploads/403b5f0e-5c17-4108-8abf-5a04da730862.jpg",
+      "itinerary": "- Day 1: Travel to the park and visit the top of the falls.\n- Day 2: Morning game drive and afternoon boat cruise.\n- Day 3: Breakfast and return to Kampala."
+    },
+    {
+      "id": "f60e9d27-f7d5-4937-82c0-612e6d5a4978",
+      "slug": "queen-elizabeth-national-park",
+      "area": "Queen Elizabeth National Park",
+      "days": 3,
+      "description": "Explore Uganda's diverse wildlife through game drives and a scenic boat cruise along the famous Kazinga Channel.",
+      "priceUsd": 700,
+      "image": "/uploads/199664ab-7564-4d61-b227-e7a41aafbf41.webp",
+      "itinerary": "- Day 1: Transfer to Queen Elizabeth National Park.\n- Day 2: Morning game drive and afternoon Kazinga Channel boat cruise.\n- Day 3: Breakfast and return journey."
+    },
+    {
+      "id": "369528fc-5b71-4739-9b5a-37af7150ce4a",
+      "slug": "sipi-falls",
+      "area": "Sipi Falls",
+      "days": 3,
+      "description": "Discover the breathtaking beauty of Sipi Falls through guided hikes, spectacular waterfall views, coffee experiences and scenic landscapes at the foothills of Mount Elgon.",
+      "priceUsd": 800,
+      "image": "/uploads/5992d12c-8be4-47c4-9511-f7ffdee7a41a.jpg",
+      "itinerary": "- Day 1: Travel to Sipi Falls, check into accommodation, enjoy a guided hike to the waterfalls and explore the surrounding scenery.\n- Day 2: Experience a local coffee tour, enjoy panoramic views of the landscape and return to Kampala."
+    }
+  ],
+  "bookings": [
+    {
+      "id": "314042cc-03eb-4d01-aba4-a801f672c574",
+      "reference": "SV-SALEZF",
+      "itemType": "tour",
+      "itemName": "Tours & Travel",
+      "fullName": "Tendo Taliq",
+      "phone": "0708875738",
+      "email": "tendotaliq55@gmail.com",
+      "travelDate": "2026-12-15",
+      "travellers": 3,
+      "requirements": "",
+      "status": "Pending",
+      "amountUsd": 0,
+      "amountPaidUsd": 0,
+      "createdAt": "2026-12-20T21:51:56.992Z"
+    },
+    {
+      "id": "68991412-a3f5-49a7-ad85-cfea5f475782",
+      "reference": "SV-5MPUUB",
+      "itemType": "tour",
+      "itemName": "Tours & Travel",
+      "fullName": "Tendo ",
+      "phone": "0708875738",
+      "email": "taltexmeathub25@gmail.com",
+      "travelDate": "2026-12-25",
+      "travellers": 10,
+      "requirements": "I need to travel to Bwindi",
+      "status": "Confirmed",
+      "amountUsd": 0,
+      "amountPaidUsd": 0,
+      "createdAt": "2026-12-24T15:32:01.514Z"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "59170418-8762-4de6-9313-01a76fe23802",
+      "fullName": "Miiro",
+      "phone": "0708875738",
+      "email": "taltexmeathub25@gmail.com",
+      "destination": "Bwindi Impenetrable",
+      "duration": "5",
+      "groupSize": "10",
+      "details": "N/A",
+      "status": "New",
+      "createdAt": "2026-12-24T15:40:11.976Z"
+    }
+  ],
+  "blogs": [
+    {
+      "id": "83592998-2a74-48e4-903a-5709d91733e5",
+      "slug": "discover-the-beauty-of-uganda-s-national-parks",
+      "title": "Discover the Beauty of Uganda's National Parks",
+      "image": "/uploads/41efab2a-0bf9-435f-a1a2-9fa47c929637.jpg",
+      "category": "Destinations",
+      "author": "",
+      "excerpt": "Explore Uganda's incredible national parks, from breathtaking savannah landscapes to tropical rainforests filled with unique wildlife and unforgettable adventures.",
+      "content": "Uganda is one of Africa's most beautiful travel destinations, offering incredible wildlife, diverse landscapes and unforgettable outdoor experiences.\n\nFrom the vast savannahs of Murchison Falls National Park to the lush rainforests of Bwindi Impenetrable National Park, the country offers something for every nature and adventure enthusiast.\n\nSome of the must-visit destinations include:\n\nMurchison Falls National Park\n\nExperience exciting game drives, boat cruises along the Nile and spectacular views of the powerful Murchison Falls.\n\nBwindi Impenetrable National Park\n\nDiscover the extraordinary experience of mountain gorilla trekking in one of the world's most remarkable rainforests.\n\nQueen Elizabeth National Park\n\nEnjoy wildlife viewing, scenic landscapes and boat cruises along the famous Kazinga Channel.\n\nKibale National Park\n\nExplore one of Africa's best-known destinations for chimpanzee tracking.\n\nUganda offers endless opportunities to explore, discover and connect with nature. Plan your next adventure and experience the Pearl of Africa.",
+      "seoTitle": "Top National Parks to Visit in Uganda | Travel Guide",
+      "seoMeta": "Discover Uganda's best national parks, wildlife experiences, safari adventures and breathtaking natural attractions.",
+      "status": "Published",
+      "publishDate": "2026-12-21"
+    },
+    {
+      "id": "8b0cf406-b861-4cfa-b0be-d3bcc41569d5",
+      "slug": "10-amazing-places-to-visit-in-uganda",
+      "title": "10 Amazing Places to Visit in Uganda",
+      "image": "/uploads/58158dcf-deb6-48fb-aebb-07ea5dfd09c5.jpg",
+      "category": "Destinations",
+      "author": "",
+      "excerpt": "Looking for your next adventure? Discover ten incredible destinations in Uganda, from spectacular waterfalls and mountain landscapes to wildlife parks and beautiful lakes.",
+      "content": "Uganda is blessed with remarkable natural attractions, making it an excellent destination for adventure seekers, nature lovers and cultural explorers.\n\nHere are ten places worth adding to your travel bucket list.\n1. Murchison Falls National Park – Famous for its powerful waterfall and incredible wildlife.\n2. Bwindi Impenetrable National Park – Home to endangered mountain gorillas.\n3. Queen Elizabeth National Park – Known for its diverse wildlife and Kazinga Channel.\n4. Sipi Falls – A beautiful collection of waterfalls surrounded by green landscapes.\n5. Lake Bunyonyi – Famous for its peaceful waters and scenic islands.\n6. Jinja – A destination for white-water rafting and Nile River adventures.\n7. Kibale National Park – A fantastic destination for chimpanzee tracking.\n8. Rwenzori Mountains – Offers spectacular mountain scenery and hiking experiences.\n9. Lake Mburo National Park – Known for zebras, impalas and walking safaris.\n10. Ssese Islands – A beautiful getaway for relaxation and lakeside experiences.\nEvery destination offers a unique experience. Whether you prefer adventure, wildlife, relaxation or cultural exploration, Uganda has something special waiting for you.",
+      "seoTitle": "10 Best Places to Visit in Uganda | Uganda Travel Guide",
+      "seoMeta": "- Explore ten beautiful places to visit in Uganda, including Sipi Falls, Bwindi, Jinja, Lake Bunyonyi and Murchison Falls. - Publication status: Published",
+      "status": "Published",
+      "publishDate": "2026-12-21"
+    },
+    {
+      "id": "0f747160-1dd3-4d8b-9214-ee4bc2c2b47b",
+      "slug": "essential-travel-tips-before-visiting-uganda",
+      "title": "Essential Travel Tips Before Visiting Uganda",
+      "image": "/uploads/b718a523-3b76-4007-97b4-c579ba0b2d45.jpg",
+      "category": "Travel Tips",
+      "author": "Travel Desk",
+      "excerpt": "Planning a trip to Uganda? Here are practical travel tips to help you prepare for a smooth, comfortable and memorable experience.",
+      "content": "Planning a trip to Uganda can be exciting, especially with its beautiful landscapes, wildlife and cultural experiences.\n\nA little preparation can make your journey more enjoyable.\n\n1. Plan Your Travel Itinerary\n\nResearch the destinations you want to visit and allocate enough time for each experience.\n\n2. Pack Appropriate Clothing\n\nBring comfortable clothing, walking shoes, rain protection and other essentials depending on your activities.\n\n3. Arrange Transportation\n\nConsider hiring a reliable tour vehicle or working with a professional travel company to make transportation easier.\n\n4. Book Accommodation Early\n\nPopular destinations can become busy during peak travel seasons. Make accommodation arrangements in advance.\n\n5. Carry Essential Travel Documents\n\nEnsure your passport, visa where applicable and other required travel documents are in order.\n\n6. Respect Local Cultures\n\nLearn about local customs and traditions, and interact respectfully with the communities you visit.\n\nWith proper planning, Uganda can offer you an unforgettable travel experience.",
+      "seoTitle": "Planning a trip to Uganda? Here are practical travel tips to help you prepare for a smooth, comfortable and memorable experience.",
+      "seoMeta": "Uganda Travel Tips: Everything You Need to Know Before Visiting",
+      "status": "Published",
+      "publishDate": "2026-12-20"
+    }
+  ],
+  "reviews": [],
+  "stats": {
+    "clientsServed": 1250,
+    "yearsOfCare": 15,
+    "destinations": 50
+  }
+}
